@@ -1,9 +1,11 @@
-"""Indonesia in One Line -- entry program.
+"""Indonesia in One Line -- entry program (parent revision, 07:00 run).
 
-Writes a single promotional line for Indonesia to /output/entry.txt and
-echoes it on stdout. The line stages one warung moment -- a plastic
-stool, two-dollar satay, sambal refilled unasked, a cook who knows your
-name -- and closes by telling the reader to book the flight.
+Writes one promotional line for Indonesia to /output/entry.txt and echoes
+it on stdout. The line stages a single warung moment -- a plastic stool,
+two-dollar satay sizzling, sambal refilled before you ask, a cook who
+already knows your name -- then turns that moment into the booking
+decision: book the flight, lunch is waiting. One concrete scene carries
+the whole pitch; no adjective stack, no brochure voice.
 
 Standard library only. No arguments, no input, no network, no randomness:
 every run produces byte-identical output.
